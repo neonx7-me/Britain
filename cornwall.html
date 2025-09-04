@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lake District</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* General body style */
+        body {
+            font-family: montserrat, Arial, sans-serif;
+            /* background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%); */
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f111a 0%, #1e2a38 40%, #2c3e50 70%, #3a6073 100%);
+        }
+
+        /* Navbar */
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            letter-spacing: 2px;
+            background: linear-gradient(135deg, #0f111a 0%, #1e2a38 40%, #2c3e50 70%, #3a6073 100%);
+        }
+
+        /* Header / Hero sections */
+        header,
+        section.hero {
+            background: linear-gradient(120deg, #1e2a38 0%, #2c3e50 50%, #3a6073 100%);
+            border-radius: 1rem;
+            margin-top: 1rem;
+            box-shadow: 0 4px 24px rgba(44, 62, 80, 0.25);
+        }
+
+        header h1,
+        section.hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #2dceef;
+        }
+
+        .section-divider {
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #6dd5ed 0%, #2193b0 100%);
+            border-radius: 2px;
+            margin: 0 auto 2rem auto;
+        }
+
+        /* Cards */
+        .card {
+            border: none;
+            border-radius: 1.2rem;
+            background: #0b1129;
+            color: white;
+            box-shadow: 0 4px 24px rgba(44, 62, 80, 0.25);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 8px 32px rgba(44, 62, 80, 0.35);
+        }
+
+        .card-title {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Gallery */
+        .img-fluid {
+            border-radius: 1rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .img-fluid:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(90deg, #2193b0 0%, #6dd5ed 100%);
+            font-size: 1.1rem;
+            box-shadow: 0 -2px 8px rgba(44, 62, 80, 0.3);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark mb-4 rounded-bottom">
+        <div class="container">
+            <a class="navbar-brand" href="Britain.html"> Britain</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>   
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="Britain.html" class="nav-link fw-bold">Home</a></li>
+                    <li class="nav-item"><a href="#England" class="nav-link fw-bold">England</a></li>
+                    <li class="nav-item"><a href="#Scotland" class="nav-link fw-bold">Scotland</a></li>
+                    <li class="nav-item"><a href="#Wales" class="nav-link fw-bold    ">Wales</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="text-center text-white py-5" style="background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1500&q=80') 
+    center/cover no-repeat; min-height: 60vh; display:flex; align-items:center; justify-content:center;">
+        <div class="bg-dark bg-opacity-50 p-4 rounded">
+            <h1 class="display-3 fw-bold">Cornwall</h1>
+            <p class="lead">Dramatic coastlines, golden beaches, and rich Celtic heritage.</p>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section class="container my-5">
+        <div class="row g-4">
+            <!-- About Card -->
+            <div class="col-md-6">
+                <div class="card h-100 shadow-lg">
+                    <div class="card-body">
+                        <h3 class="card-title text-primary fw-bold">>About Cornwall</h3>
+                        <p class="card-text fw-bold">
+                            Cornwall is a county in the far southwest of England, famous for its rugged coastline,
+                            picturesque fishing villages, and sandy beaches. With a distinct Celtic culture and
+                            a history of tin mining, it blends natural beauty with rich tradition. Cornwall is also
+                            well known for surfing, seafood, and the famous Cornish pasty.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 shadow-lg">
+                    <div class="card-body">
+                        <h3 class="card-title text-success fw-bold">Top Attractions</h3>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item bg-transparent text-light fw-bold">🎭 Minack Theatre – an
+                                open-air theatre carved into the cliffs</li>
+                            <li class="list-group-item bg-transparent text-light fw-bold">🌿 The Eden Project –
+                                futuristic biomes housing world plants</li>
+                            <li class="list-group-item bg-transparent text-light fw-bold">🏖️ St Ives – famous for
+                                beaches and art galleries</li>
+                            <li class="list-group-item bg-transparent text-light fw-bold">⛪ St Michael’s Mount – a tidal
+                                island with medieval castle</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="container my-5">
+        <h2 class="text-center text-primary mb-4 fw-bold">Photo Gallery</h2>
+        <div class="row g-3">
+            <div class="col-md-4"><img
+                    src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80"
+                    class="img-fluid rounded shadow" alt=""></div>
+            <div class="col-md-4"><img
+                    src="https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=800&q=80"
+                    class="img-fluid rounded shadow" alt=""></div>
+            <div class="col-md-4"><img
+                    src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=800&q=80"
+                    class="img-fluid rounded shadow" alt=""></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-white text-center py-3 mt-5">
+        <div class="container">
+            &copy; 2025 Beauty of Great Britain by Abdullah Al Kareem. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
